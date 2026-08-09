@@ -12,3 +12,7 @@ python weather.py "New York"
 ## Author
 
 Hanaan Mir
+
+## License
+
+MIT
